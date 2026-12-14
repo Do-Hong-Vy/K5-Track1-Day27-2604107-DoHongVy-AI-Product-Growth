@@ -20,7 +20,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - NẾU: L3 (tỷ lệ chi phí AI nhóm 10% dùng nặng nhất ÷ 99.000đ) > 60% (> 59.400đ/người/tháng)
 - TRONG: 4 tuần liên tiếp (1 chu kỳ hóa đơn)
 - VÀ: nhóm 10% dùng nặng có ≥ 30 khách trả phí
-- THÌ: Áp trần 30 giờ ghi âm/tháng cho gói 99.000đ và tách gói Pro 249.000đ hoặc tính phí phụ trội theo giờ cho nhóm vượt trần.
+- THÌ: Áp trần mức dùng hợp lý tương đương ≤ 55.000đ chi phí AI/tháng (khoảng 2 lần mức dùng trung bình) cho gói 99.000đ và tách gói Pro 249.000đ hoặc tính phí phụ trội theo giờ cho nhóm vượt trần.
 - KHÔNG THÌ: Không tăng giá gói 99.000đ đồng loạt cho toàn bộ người dùng (sẽ làm mất 90% người dùng nhẹ có biên lãi cao chỉ để bù lỗ cho 10% dùng nặng).
 
 ## Luật 3 · O1 ⏹
