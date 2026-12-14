@@ -97,7 +97,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 ## 1. Thông tin người nộp
 
 - Họ và tên: Đỗ Hồng Vỹ
-- Mã học viên: 2604107
+- Mã học viên: 2A202604107
 - Lớp: K5 - Track 1
 - Bài đã chọn: A · Keeply
 
@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Độ phẳng đường giữ chân sau W4) đang ở mức rơi 35,0% trên Đợt 3 (20% xuống 13% giữa W4–W6) và đang màu ĐỎ.
+- Luật chạy đầu tiên: Luật 4, vì số Khối 2 đẩy O3 (chi phí AI bình quân phân bổ mỗi khách trả phí) lên 64.885đ/tháng vượt ngưỡng đỏ 52.000đ (do 9.000 người miễn phí đốt 22,5 triệu đ/tháng) trong đủ cửa sổ 2 tuần với 9.610 người dùng hoạt động.
+- Tôi sẽ KHÔNG: Giữ nguyên gói miễn phí dùng mô hình AI đắt tiền không kiểm soát rồi lấy lý do "tăng trưởng người dùng trước, tính lãi sau" trong khi hóa đơn AI đang làm thời gian hoàn vốn vọt lên 12,3 tháng.
